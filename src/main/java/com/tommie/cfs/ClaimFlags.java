@@ -34,7 +34,6 @@ import org.slf4j.Logger;
 public class ClaimFlags
 {
     public static final String MODID = "cfs";
-    //Testing the commits
     public ClaimFlags()
     {
         IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
